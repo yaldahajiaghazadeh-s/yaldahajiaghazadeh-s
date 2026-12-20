@@ -27,4 +27,4 @@ I'm a Software Engineering student passionate about building intelligent softwar
 Artificial Intelligence · Machine Learning · Computer Vision · Natural Language Processing · Data Science
 
 ### 📫 Connect with Me
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/yalda-hajiaghazadeh-5578b6449)
+- LinkedIn: [My LinkedIn Profile] or My Email Address
