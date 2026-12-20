@@ -28,3 +28,16 @@ Artificial Intelligence · Machine Learning · Computer Vision · Natural Langua
 
 ### 📫 Connect with Me
 - LinkedIn: [My LinkedIn Profile] or My Email Address
+
+
+## 🛠️ Languages and Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,fastapi,postgres,mysql,mongodb,git,github,docker" />
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=yaldahajiaghazadeh-s&show_icons=true&theme=default&hide_border=true" />
+</p>
